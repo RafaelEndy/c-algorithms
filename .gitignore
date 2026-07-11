@@ -53,3 +53,13 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Ignorar pastas de output do VS Code/Code Runner
+output/
+*/output/
+
+# Ignorar configuracoes locais do editor
+.vscode/
+
+# Ignorar o arquivo de texto gerado pelo programa (manteremos so o nomes.txt)
+nomes_ordenados.txt
